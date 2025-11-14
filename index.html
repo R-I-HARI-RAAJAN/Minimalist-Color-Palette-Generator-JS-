@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Harmonious Palette Generator</h1>
+        <div class="controls">
+            <input type="text" id="hexInput" placeholder="#24A19C" maxlength="7" value="#24A19C">
+            <select id="ruleSelect">
+                <option value="analogous">Analogous</option>
+                <option value="complementary">Complementary</option>
+                <option value="triadic">Triadic</option>
+                <option value="monochromatic">Monochromatic</option>
+            </select>
+            <button id="generateBtn">Generate Palette</button>
+        </div>
+
+        <div id="paletteContainer" class="palette-container">
+            </div>
+
+        <div id="infoMessage" class="info-message">
+            Click on any color swatch to copy its Hex Code.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
